@@ -42,9 +42,6 @@ PRODUCT_PACKAGES += \
     update_engine_sideload \
     update_verifier
 
-PRODUCT_PACKAGES_DEBUG += \
-    update_engine_client
-
 # Retained OTA camera and MIMD memory controls require the v1 hierarchy.
 # Override only memory; retain the platform CPU, cpuset, I/O and freezer setup.
 PRODUCT_COPY_FILES += \
@@ -85,7 +82,6 @@ include $(DEVICE_PATH)/configs/camera/camera.mk
 include $(DEVICE_PATH)/configs/access/access.mk
 include $(DEVICE_PATH)/configs/vm/vm.mk
 include $(DEVICE_PATH)/configs/sensors/sensors.mk
-include $(DEVICE_PATH)/fan/fan.mk
 include $(DEVICE_PATH)/display/display.mk
 include $(DEVICE_PATH)/configs/oem/udfps/udfps.mk
 include $(DEVICE_PATH)/configs/oem/apps/apps.mk
